@@ -12,6 +12,6 @@ Frontend-Frontend developer operators own the browser. They can build reusable c
 
 Frontend-Backend developer operators focus on building APIs and integrating with databases. Operators with this qualification can rapidly build scale-able REST and Graphql API style endpoints. They can integrate data stored in key/value stores and relational databases.
 
-## FE-DevOp Operator
+## FE-DevOps Operator
 
 Frontend-Developer-Operations operators build infrastructure and enable all other frontend developers. They focus on containerization, CI/CD deployments, workflows, and building cloud native solutions.
