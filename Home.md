@@ -15,3 +15,9 @@ Frontend-Backend developer operators focus on building APIs and integrating with
 ## FE-DevOps Operator
 
 Frontend-Developer-Operations operators build infrastructure and enable all other frontend developers. They focus on containerization, CI/CD deployments, workflows, and building cloud native solutions.
+
+## Expected deliverables
+
+To qualify as a full-stack frontend developer students should be able to demonstrate the knowledge and skills listed in these wikis. This clarity will help students prioritize content as primary, secondary, and tertiary details. The focus should help students know what content is foundational.
+​
+At the end of this course students should be able to collaboratively plan, build, and deploy tested full stack web apps to multiple cloud services at enterprise level scale.
